@@ -1,5 +1,5 @@
-### Collocation
-TODO
-
 ### Close words
-TODO
+Feature extractor that outputs the vector of the count for each word that is typically around the given word. At first use, builds the list of typical 'close words', and writes it in corpus/close_words/. TODO : make it so that the list is build according to the right corpus (-> backlinks). TODO : instead of taking the k most typical words, take k/s words from each backlink, where s is the number of backlinks (?).
+
+### Collocation
+Feature extractor that outputs the vector of the count for each collocation that is typically around the given word. At first use, builds the list of typical collocations, and writes it in corpus/collocation/. TODO : make it so that the list is build according to the right corpus (-> backlinks). TODO : instead of taking the k most typical collocations, take k/s words from each backlink, where s is the number of backlinks (?).
