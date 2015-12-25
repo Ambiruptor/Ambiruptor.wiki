@@ -36,3 +36,21 @@ CREATE INDEX index_articles ON articles(id)
 CREATE INDEX index_links_from ON links(id_from)
 CREATE INDEX index_links_to ON links(id_to)
 ```
+The indexes are created after having inserted the values (more efficient). The following configuration is used:
+```sql
+PRAGMA main.synchronous  = OFF
+PRAGMA main.locking_mode = EXCLUSIVE
+PRAGMA main.journal_mode = OFF
+PRAGMA main.auto_vacuum  = NONE
+PRAGMA main.page_size    = 65536
+```
+
+### How to use it ?
+To get the corpus for the ambiguous word "Bar", you have to provide the path to the wikidump file and the path where the database (will be / is) stored.
+```python3
+data = DataMining()
+data.set_wikidump_filename("data/wikidump.xml")
+data.set_database_filename("data/wikidump.db")
+data.build()
+corpus = data.get_corpus("Bar")
+```
