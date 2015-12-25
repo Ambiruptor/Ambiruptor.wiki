@@ -45,7 +45,7 @@ PRAGMA main.auto_vacuum  = NONE
 PRAGMA main.page_size    = 65536
 ```
 
-### How to use it ?
+### How to use the python API ?
 To get the corpus for the ambiguous word "Bar", you have to provide the path to the wikidump file and the path where the database (will be / is) stored.
 ```python
 from ambiruptor.library.miners.wiki_miners import DataMining
