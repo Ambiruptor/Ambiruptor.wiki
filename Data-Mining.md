@@ -5,7 +5,7 @@ The Wiki miner (wiki_miner.py) works using a wikipedia dump file
 
 **Example** : http://dumps.wikimedia.org/enwiki/20151201/
 
-The xml file **enwiki-YYYMMDD-pages-meta-current.xml.bz2** uses the following syntax:
+The xml file **enwiki-YYYYMMDD-pages-meta-current.xml.bz2** uses the following syntax:
 ```xml
 <mediawiki>
   <page>
