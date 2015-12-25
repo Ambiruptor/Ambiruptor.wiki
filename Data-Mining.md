@@ -21,4 +21,5 @@ The xml file **enwiki-YYYMMDD-pages-meta-current.xml.bz2** uses the following sy
 <mediawiki>
 ```
 We use the **title** of a page as his identifier (see https://en.wikipedia.org/wiki/Wikipedia:Article_titles)
-The namespace is the type of the page (see https://en.wikipedia.org/wiki/Wikipedia:Namespace)
+The **namespace** is the type of the page (see https://en.wikipedia.org/wiki/Wikipedia:Namespace)
+
