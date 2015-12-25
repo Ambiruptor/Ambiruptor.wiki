@@ -47,10 +47,22 @@ PRAGMA main.page_size    = 65536
 
 ### How to use it ?
 To get the corpus for the ambiguous word "Bar", you have to provide the path to the wikidump file and the path where the database (will be / is) stored.
-```python3
+```python
+from ambiruptor.library.miners.wiki_miners import DataMining
 data = DataMining()
 data.set_wikidump_filename("data/wikidump.xml")
 data.set_database_filename("data/wikidump.db")
 data.build()
 corpus = data.get_corpus("Bar")
+```
+You can also try to look at the database (in a command line):
+```bash
+sqlite3 data/wikidump.db
+```
+Then try one of the following queries:
+```sql
+SELECT COUNT(*) FROM articles;
+SELECT COUNT(*) FROM links;
+SELECT id_to FROM links WHERE id_from="Bar"
+SELECT id_from FROM links WHERE id_to="Bar_(establishment)"
 ```
