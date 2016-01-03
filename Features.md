@@ -9,7 +9,6 @@ You first need two build one instance of each feature you want to use:
 import ambiruptor.library.preprocessors.feature_extractors as fe
 feature1 = fe.FeatureExtractor1()
 feature2 = fe.FeatureExtractor2()
-# ...
 ```
 Then just add those features to the interface.
 ```python
