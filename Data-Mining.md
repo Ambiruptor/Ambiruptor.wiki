@@ -65,6 +65,6 @@ SELECT COUNT(*) FROM articles;                               # Number of article
 SELECT COUNT(*) FROM links;                                  # Number of links
 SELECT id_to FROM links WHERE id_from="Bar"                  # Links from the "Bar" wikipage
 SELECT id_from FROM links WHERE id_to="Bar_(establishment)"  # Links to the "Bar_(establishment)" wikipage
-SELECT text from articles where id="Drink";                  # Text of the "Drink" wikipage
-EXPLAIN QUERY PLAN SELECT text FROM articles WHERE id=?;     # Check that request are processed efficiently
+SELECT text FROM articles WHERE id="Drink";                  # Text of the "Drink" wikipage
+EXPLAIN QUERY PLAN SELECT text FROM articles WHERE id=?;     # Check that requests are processed efficiently
 ```
