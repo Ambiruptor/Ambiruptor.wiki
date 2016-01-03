@@ -2,7 +2,7 @@
 
 To extract features you need two types of classes (implemented in ```ambiruptor/library/preprocessors/feature_extractors```)
 * One interface (```AmbiguousExtractor``` or ```CorpusExtractor```)
-* Several features (subclasses of ```python ambiruptor.base.core.FeatureExtractor```)
+* Several features (subclasses of ```ambiruptor.base.core.FeatureExtractor```)
 
 You first need two build one instance of each feature you want to use:
 ```python
@@ -10,6 +10,12 @@ import ambiruptor.library.preprocessors.feature_extractors as fe
 feature1 = fe.FeatureExtractor1()
 feature2 = fe.FeatureExtractor2()
 # ...
+```
+Then just add those features to the interface.
+```python
+corpus_extractor = fe.CorpusExtraction()
+corpus_extractor.add_feature(feature1)
+corpus_extractor.add_feature(feature2)
 ```
 
 ## Different features implemented
