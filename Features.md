@@ -6,15 +6,16 @@ To extract features you need two types of classes (implemented in ```ambiruptor/
 
 You first need two build one instance of each feature you want to use:
 ```python
-import ambiruptor.library.preprocessors.feature_extractors as fe
-feature1 = fe.FeatureExtractor1()
-feature2 = fe.FeatureExtractor2()
+import ambiruptor.library.preprocessors.feature_extractors as feature_extractors
+import ambiruptor.library.preprocessors.data_structures as data_structures
+feature1 = feature_extractors.FeatureExtractor1()
+feature2 = feature_extractors.FeatureExtractor2()
 ```
 Then just add those features to the interface.
 
 #### CorpusExtraction
 ```python
-corpus_extractor = fe.CorpusExtraction()
+corpus_extractor = feature_extractors.CorpusExtraction()
 corpus_extractor.add_feature(feature1)
 corpus_extractor.add_feature(feature2)
 ```
@@ -25,11 +26,11 @@ In order to extract features in the corpus, you just have to run:
 corpus = ["This ", ("bass", "Bass_(fish)"), " used to play ", ("bass", "Bass_(instrument)"), "."]
 train_data = corpus_extractor.extract_features(corpus)
 ```
-The object ```train_data``` is an instance of the class ```ambiruptor.library.preprocessors.data_structures.TrainData```
+The object ```train_data``` is an instance of the class ```data_structures.TrainData```
 
 #### AmbiguousExtraction
 ```python
-ambiguous_extractor = fe.AmbiguousExtractor()
+ambiguous_extractor = feature_extractors.AmbiguousExtractor()
 ambiguous_extractor.add_feature(feature1)
 ambiguous_extractor.add_feature(feature2)
 ```
@@ -39,7 +40,7 @@ In order to extract features from an ambiguous text, you just have to run:
 text = "This bass used to play bass."
 ambiguous_data = ambiguous_extractor.extract_features(text, "bass")
 ```
-The object ```ambiguous_data``` is an instance of the class ```ambiruptor.library.preprocessors.data_structures.AmbiguousData```
+The object ```ambiguous_data``` is an instance of the class ```data_structures.AmbiguousData```
 
 ## Different features implemented
 
