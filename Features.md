@@ -25,7 +25,7 @@ train_data = corpus_extractor.extract_features(corpus)
 Where ```corpus``` is the object returned by a data miner.
 ```python
 # For example with the sentence "This bass used to play bass."
-corpus = ["This ", ("bass", Bass_(fish)), " used to play ", ("bass", "Bass_(instrument)"), "."]
+corpus = ["This ", ("bass", "Bass_(fish)"), " used to play ", ("bass", "Bass_(instrument)"), "."]
 ```
 
 #### ```AmbiguousExtraction```
