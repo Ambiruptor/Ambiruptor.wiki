@@ -11,11 +11,24 @@ feature1 = fe.FeatureExtractor1()
 feature2 = fe.FeatureExtractor2()
 ```
 Then just add those features to the interface.
+
+#### ```CorpusExtraction```
 ```python
 corpus_extractor = fe.CorpusExtraction()
 corpus_extractor.add_feature(feature1)
 corpus_extractor.add_feature(feature2)
 ```
+In order to extract features in the corpus, you just have to run:
+```python
+train_data = corpus_extractor.extract_features(corpus)
+```
+Where ```corpus``` is the object returned by a data miner.
+```python
+# For example
+corpus = ["A ", ("bar", "bar_(establishment)"), " is a retail business establishment that serves alcoholic beverages"]
+```
+
+#### ```AmbiguousExtraction```
 
 ## Different features implemented
 
