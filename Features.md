@@ -5,7 +5,7 @@ To extract features you need two types of classes (implemented in ```ambiruptor/
 * Several features (subclasses of ```python ambiruptor.base.core.FeatureExtractor```)
 
 You first need two build one instance of each feature you want to use:
-```
+```python
 import ambiruptor.library.preprocessors.feature_extractors as fe
 feature1 = fe.FeatureExtractor1()
 feature2 = fe.FeatureExtractor2()
