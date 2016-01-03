@@ -26,11 +26,11 @@ In order to extract features in the corpus, you just have to run:
 corpus = ["This ", ("bass", "Bass_(fish)"), " used to play ", ("bass", "Bass_(instrument)"), "."]
 train_data = corpus_extractor.extract_features(corpus)
 ```
-The object ```train_data``` is an instance of the class ```data_structures.TrainData```
+The object ```train_data``` is an instance of the class ```data_structures.TrainData```.
 
 #### AmbiguousExtraction
 ```python
-ambiguous_extractor = feature_extractors.AmbiguousExtractor()
+ambiguous_extractor = feature_extractors.AmbiguousExtraction()
 ambiguous_extractor.add_feature(feature1)
 ambiguous_extractor.add_feature(feature2)
 ```
@@ -40,7 +40,7 @@ In order to extract features from an ambiguous text, you just have to run:
 text = "This bass used to play bass."
 ambiguous_data = ambiguous_extractor.extract_features(text, "bass")
 ```
-The object ```ambiguous_data``` is an instance of the class ```data_structures.AmbiguousData```
+The object ```ambiguous_data``` is an instance of the class ```data_structures.AmbiguousData```.
 
 ## Different features implemented
 
