@@ -12,7 +12,7 @@ feature2 = fe.FeatureExtractor2()
 ```
 Then just add those features to the interface.
 
-#### ```CorpusExtraction```
+#### CorpusExtraction
 ```python
 corpus_extractor = fe.CorpusExtraction()
 corpus_extractor.add_feature(feature1)
@@ -20,15 +20,26 @@ corpus_extractor.add_feature(feature2)
 ```
 In order to extract features in the corpus, you just have to run:
 ```python
+# corpus is the object returned by the data miner
+# for example with the sentence "This bass used to play bass."
+corpus = ["This ", ("bass", "Bass_(fish)"), " used to play ", ("bass", "Bass_(instrument)"), "."]
 train_data = corpus_extractor.extract_features(corpus)
 ```
-Where ```corpus``` is the object returned by a data miner.
-```python
-# For example with the sentence "This bass used to play bass."
-corpus = ["This ", ("bass", "Bass_(fish)"), " used to play ", ("bass", "Bass_(instrument)"), "."]
-```
+The object ```train_data``` is an instance of the class ```ambiruptor.library.preprocessors.data_structures.TrainData```
 
-#### ```AmbiguousExtraction```
+#### AmbiguousExtraction
+```python
+ambiguous_extractor = fe.AmbiguousExtractor()
+ambiguous_extractor.add_feature(feature1)
+ambiguous_extractor.add_feature(feature2)
+```
+In order to extract features from an ambiguous text, you just have to run:
+```python
+# text is a plain text string
+text = "This bass used to play bass."
+ambiguous_data = ambiguous_extractor.extract_features(text, "bass")
+```
+The object ```ambiguous_data``` is an instance of the class ```ambiruptor.library.preprocessors.data_structures.AmbiguousData```
 
 ## Different features implemented
 
